@@ -1,0 +1,34 @@
+{
+  "repositories": {
+    "critical": [
+      "yasmramos/warmup-framework",
+      "yasmramos/MindForge",
+      "yasmramos/nullsafe"
+    ],
+    "enterprise": [
+      "apache/ofbiz-framework",
+      "apache/netbeans"
+    ],
+    "jvm_internals": [
+      "openjdk/jdk",
+      "graalvm/native-build-tools"
+    ]
+  },
+  "filters": {
+    "include_patterns": ["*.java"],
+    "exclude_patterns": ["test/**", "target/**", "build/**", "**/tests/**"]
+  },
+  "technical_config": {
+    "model_name": "all-MiniLM-L6-v2",
+    "chunking_strategy": "file_level",
+    "max_file_size_kb": 100,
+    "embedding_batch_size": 32,
+    "faiss_index_type": "IndexFlatIP",
+    "normalize_embeddings": true
+  },
+  "jdk_filters": {
+    "openjdk/jdk": {
+      "include_paths": ["src/java.base/**"]
+    }
+  }
+}

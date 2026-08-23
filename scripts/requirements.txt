@@ -1,0 +1,5 @@
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+numpy==1.24.3
+pygithub==2.1.1
+tqdm==4.66.1
